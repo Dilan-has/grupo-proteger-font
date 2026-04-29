@@ -1,4 +1,4 @@
-import { addAuthHeader } from '@/modules/script/auth/interceptor.ts'
+import { addAuthHeader } from '@/modules/script/auth/interceptor'
 
 export const delete_affiliate = async (id: number): Promise<any> => {
   try {

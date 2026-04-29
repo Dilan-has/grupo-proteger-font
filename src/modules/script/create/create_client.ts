@@ -1,6 +1,6 @@
 import { addAuthHeader } from '@/modules/script/auth/interceptor'
 
-export const createClient = async (client: Client): Promise<any> => {
+export const createClient = async (client: any): Promise<any> => {
   try {
     const response = await addAuthHeader(`http://localhost:8080/api/v1/clients`, {
       method: 'POST',

@@ -1,6 +1,6 @@
 import { addAuthHeader } from '@/modules/script/auth/interceptor'
 
-export const updateAffiliate = async (affiliate: Affiliate): Promise<any> => {
+export const updateAffiliate = async (affiliate: any): Promise<any> => {
   try {
     const response = await addAuthHeader(`http://localhost:8080/api/v1/affiliates`, {
       method: 'PUT',
