@@ -1,6 +1,6 @@
 import { addAuthHeader } from '@/modules/script/auth/interceptor'
 
-export const createCredential = async (credential: Credential): Promise<any> => {
+export const createCredential = async (credential: any): Promise<any> => {
   try {
     const response = await addAuthHeader(`http://localhost:8080/api/v1/credentials`, {
       method: 'POST',

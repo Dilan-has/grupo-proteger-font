@@ -6,10 +6,11 @@ export async function search_credentials(id: number): Promise<any> {
     if (!response.ok) {
       throw new Error('Network response was not ok')
     }
-    return await response.json()
+    const result = await response.json()
+    return result.data || result
   } catch (error) {
-    console.error('Error fetching affiliate:', error)
-    return null
+    console.error('Error fetching credentials:', error)
+    return []
   }
 }
 
@@ -19,9 +20,10 @@ export async function search_credentials_id(id: number): Promise<any> {
     if (!response.ok) {
       throw new Error('Network response was not ok')
     }
-    return await response.json()
+    const result = await response.json()
+    return result.data || result
   } catch (error) {
-    console.error('Error fetching affiliate:', error)
+    console.error('Error fetching credential:', error)
     return null
   }
 }

@@ -2,6 +2,7 @@
 import { login } from '@/modules/script/auth/auth.ts'
 
 export default {
+  name: 'AppHome',
   data() {
     return {
       credentials: {
